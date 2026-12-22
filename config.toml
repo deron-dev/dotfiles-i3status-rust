@@ -1,0 +1,32 @@
+icons_format = "{icon}"
+
+[theme]
+theme = "ctp-mocha"
+
+[icons]
+icons = "awesome4"
+
+[[block]]
+block = "sound"
+
+[[block.click]]
+button = "left"
+cmd = "pavucontrol"
+
+[[block]]
+block = "time"
+interval = 5
+format = " $timestamp.datetime(f:'%a %m-%d %b %-I:%M %P') "
+
+[block.theme_overrides]
+idle_bg = "#000000"
+idle_fg = "#ffffff"
+
+[[block]]
+block = "time"
+interval = 5
+format = " $timestamp.datetime(f:'%Y') "
+
+[block.theme_overrides]
+idle_bg = "#333333"
+idle_fg = "#ffffff"
